@@ -1,6 +1,6 @@
 # docuseal
 
-![Version: 1.143.0](https://img.shields.io/badge/Version-1.143.0-informational?style=flat-square) ![AppVersion: 3.4.1](https://img.shields.io/badge/AppVersion-3.4.1-informational?style=flat-square)
+![Version: 1.144.0](https://img.shields.io/badge/Version-1.144.0-informational?style=flat-square) ![AppVersion: 3.4.2](https://img.shields.io/badge/AppVersion-3.4.2-informational?style=flat-square)
 
 docuseal helm package
 
@@ -79,7 +79,7 @@ N/A
 | env | object | See below | environment variables. See more environment variables in the [docuseal documentation](https://github.com/docusealco/docuseal). |
 | image.pullPolicy | string | `"IfNotPresent"` | image pull policy |
 | image.repository | string | `"docuseal/docuseal"` | image repository |
-| image.tag | string | `"3.4.1@sha256:a04d43bf6367d92f4e056c5fa289d315170f48cf48e1066979e0b12d4085188d"` | image tag |
+| image.tag | string | `"3.4.2@sha256:584721be5dc8ca58cbb91213d0e1f8e80ac661593fc3f33f0796d9f00f6425bd"` | image tag |
 | ingress.main | object | See values.yaml | Enable and configure ingress settings for the chart under this key. |
 | persistence | object | See values.yaml | Configure persistence settings for the chart under this key. |
 | service | object | See values.yaml | Configures service settings for the chart. |
