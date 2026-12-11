@@ -13576,6 +13576,28 @@ entries:
   - annotations:
       artifacthub.io/changes: |-
         - kind: changed
+          description: Update matrixdotorg/synapse Docker tag to v1.167.0
+    apiVersion: v2
+    appVersion: v1.167.0
+    created: "2026-12-11T07:12:25.496860067Z"
+    description: A Helm chart to deploy a Matrix homeserver stack into Kubernetes
+    digest: bcc03b1ad1c0fd4a9f07c977d861ec7585a8e634d7b11bd05c3ce36e657c9a03
+    home: https://github.com/zekker6/helm-charts/tree/main/charts/apps/matrix
+    icon: https://upload.wikimedia.org/wikipedia/commons/7/7c/Matrix_icon.svg
+    maintainers:
+    - email: me@zekker.dev
+      name: zekker6
+      url: https://github.com/zekker6/
+    name: matrix
+    sources:
+    - https://github.com/zekker6/helm-charts/tree/main/charts/apps/matrix
+    type: application
+    urls:
+    - https://github.com/zekker6/helm-charts/releases/download/matrix-3.41.0/matrix-3.41.0.tgz
+    version: 3.41.0
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
           description: Update matrixdotorg/synapse Docker tag to v1.166.0
     apiVersion: v2
     appVersion: v1.166.0
@@ -28175,4 +28197,4 @@ entries:
     urls:
     - https://github.com/zekker6/helm-charts/releases/download/sockpuppetbrowser-0.1.0/sockpuppetbrowser-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-08T17:03:32.517932374Z"
+generated: "2026-12-11T07:12:26.675546595Z"
